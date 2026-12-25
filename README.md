@@ -42,3 +42,7 @@ Your profile, stories and drafts are saved in `~/linkedin-ghostwriter/`, outside
 ## Make it better
 
 Improvements to the questions, hook types and de-AI list are welcome. Use invented examples in pull requests, never your own stories or a customer's.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
